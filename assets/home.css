@@ -20,7 +20,7 @@ main{position:relative;min-height:100svh;overflow:hidden}
 .intro{display:flex;flex-direction:column;align-items:center;text-align:center;padding:88px var(--pad) 0}
 .hey{font:600 clamp(19px,1.7vw,22px)/1.3 var(--sans);color:var(--text);letter-spacing:-.015em}
 .role{margin-top:2px;font:700 clamp(52px,7.4vw,88px)/1.02 var(--sans);color:var(--text);letter-spacing:-.04em}
-.sub{margin-top:14px;font-size:17px;line-height:1.5;color:var(--text-3);max-width:40ch;letter-spacing:-.01em}
+.sub{text-wrap:balance;margin-top:14px;font-size:17px;line-height:1.5;color:var(--text-3);max-width:40ch;letter-spacing:-.01em}
 .memoji{display:block;width:230px;height:auto;margin:20px auto 8px;filter:drop-shadow(0 18px 24px rgba(0,0,0,.10));animation:rise .7s var(--ease) both}
 @keyframes rise{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:none}}
 
