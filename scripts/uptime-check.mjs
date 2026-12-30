@@ -1,10 +1,10 @@
-// One uptime check: request the homepage and the resume, append the result to uptime.json.
+// One uptime check: request the homepage and one project page, append the result to uptime.json.
 // Usage: node scripts/uptime-check.mjs <path/to/uptime.json>
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
 const out = process.argv[2];
 const BASE = process.env.SITE_URL || 'https://abtaheeislam.com';
-const targets = ['/', '/CVA.pdf'];
+const targets = ['/', '/work/liveability-index.html'];
 
 async function probe(path) {
   const t0 = performance.now();

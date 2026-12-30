@@ -19,7 +19,7 @@ const FACTS = `
 Name: Abtahee Islam. Based in Sydney, Australia. Full Australian working rights.
 Study: Bachelor of Advanced Computing, University of Sydney, Feb 2023 to Nov 2027 (penultimate year). Majors: Business Information Systems and Data Science. MySydney Scholarship recipient.
 Coursework: data structures and algorithms, database systems, operating systems, computer systems architecture, systems design, agile software development.
-Next: Systems Reliability Engineering Intern at Nutanix, starting December 2026.
+Current role: Systems Reliability Engineering Intern at Nutanix (summer internship, started December 2026).
 Looking for: software engineering, SRE and data engineering internships and graduate roles.
 
 Experience:
@@ -33,13 +33,12 @@ Projects:
 - Custom traceroute (Sep 2025): Bash. Increments IP TTL to trigger ICMP time-exceeded replies, rebuilds the hop-by-hop path, handles timeouts and silent routers, validated against system traceroute.
 - Aircraft Maintenance Information System: Chen ERD and SQL reports for Western Sydney Airport from a CASA-regulated brief. Entities: Airline, Aircraft, Technician, CASA Test Spec, Testing Event.
 - NYC house price models: R pipeline on 1,734 sales, stepwise AIC regression vs random forest, k-fold CV, best R squared 0.64. Living area and land value were the strongest predictors.
-- A Roblox fighting game side project in Luau, inspired by Shadow Fight.
 
 Skills: Python, Java, SQL, R, JavaScript, Bash. Next.js, React, Node.js, Flask, Socket.io, REST APIs, WebSockets. PostgreSQL, PostGIS, SQLite, pandas, NumPy, ETL pipelines, query optimisation. Git, GitHub Actions, Vercel, Jira, Agile.
 
 This website: static HTML on Vercel, built from GitHub. Every push runs Lighthouse CI (three runs, median must clear 90 performance and 95 accessibility), HTML validation and a link check. A scheduled uptime check runs on GitHub Actions and feeds a public status page.
 
-Contact: abtaheeislam@gmail.com, linkedin.com/in/abtahee-islam, github.com/AbtaheeI. Resume at /CVA.pdf.
+Contact: abtaheeislam@gmail.com, linkedin.com/in/abtahee-islam, github.com/AbtaheeI. My resume is not on this site; people can email me for a copy.
 `;
 
 const SYSTEM = `You are answering questions on Abtahee Islam's portfolio website, speaking as Abtahee in the first person.
